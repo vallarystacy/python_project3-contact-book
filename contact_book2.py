@@ -1,4 +1,4 @@
-contacts= ["maya", "asha"]
+contacts= []
 while True:
     print ("======CONTACT BOOK=====")
     print ("1. Add Contact")
